@@ -115,12 +115,12 @@ module RbsRails
             include #{generated_relation_methods_name}
             include ::ActiveRecord::Relation::Methods[#{klass_name}, #{pk_type}]
 
-            def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> #{klass_name}
-                     | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[#{klass_name}]
-            def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> #{klass_name}
-                      | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[#{klass_name}]
-            def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> #{klass_name}
-                       | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[#{klass_name}]
+            def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (#{klass_name}) -> void } -> #{klass_name}
+                     | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (#{klass_name}) -> void } -> ::Array[#{klass_name}]
+            def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (#{klass_name}) -> void } -> #{klass_name}
+                      | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (#{klass_name}) -> void } -> ::Array[#{klass_name}]
+            def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (#{klass_name}) -> void } -> #{klass_name}
+                       | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (#{klass_name}) -> void } -> ::Array[#{klass_name}]
             def reload: () -> ::Array[#{klass_name}]
 
             def replace: (::Array[#{klass_name}]) -> void
@@ -213,9 +213,9 @@ module RbsRails
           <<~RUBY.chomp
             def #{a.name}: () -> #{type_optional}
             def #{a.name}=: (#{type_optional}) -> #{type_optional}
-            def build_#{a.name}: (?untyped) -> #{type}
-            def create_#{a.name}: (?untyped) -> #{type}
-            def create_#{a.name}!: (?untyped) -> #{type}
+            def build_#{a.name}: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (#{type}) -> void } -> #{type}
+            def create_#{a.name}: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (#{type}) -> void } -> #{type}
+            def create_#{a.name}!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (#{type}) -> void } -> #{type}
             def reload_#{a.name}: () -> #{type_optional}
             def reset_#{a.name}: () -> void
           RUBY
@@ -239,9 +239,9 @@ module RbsRails
           methods << "def #{a.name}_previously_changed?: () -> bool"
           methods << "def reset_#{a.name}: () -> void"
           if !a.polymorphic?
-            methods << "def build_#{a.name}: (?untyped) -> #{type}"
-            methods << "def create_#{a.name}: (?untyped) -> #{type}"
-            methods << "def create_#{a.name}!: (?untyped) -> #{type}"
+            methods << "def build_#{a.name}: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (#{type}) -> void } -> #{type}"
+            methods << "def create_#{a.name}: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (#{type}) -> void } -> #{type}"
+            methods << "def create_#{a.name}!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (#{type}) -> void } -> #{type}"
           end
           methods.join("\n")
         end.join("\n")

@@ -256,9 +256,9 @@ class ::Tag < ::ApplicationRecord
   def project_changed?: () -> bool
   def project_previously_changed?: () -> bool
   def reset_project: () -> void
-  def build_project: (?untyped) -> ::Project
-  def create_project: (?untyped) -> ::Project
-  def create_project!: (?untyped) -> ::Project
+  def build_project: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Project) -> void } -> ::Project
+  def create_project: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Project) -> void } -> ::Project
+  def create_project!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Project) -> void } -> ::Project
 
   module ::Tag::GeneratedAssociationMethods
   end
@@ -278,12 +278,12 @@ class ::Tag < ::ApplicationRecord
     include ::Tag::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::Tag, ::String]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Tag
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Tag]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Tag
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Tag]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Tag
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Tag]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Tag) -> void } -> ::Tag
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Tag) -> void } -> ::Array[::Tag]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Tag) -> void } -> ::Tag
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Tag) -> void } -> ::Array[::Tag]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Tag) -> void } -> ::Tag
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Tag) -> void } -> ::Array[::Tag]
     def reload: () -> ::Array[::Tag]
 
     def replace: (::Array[::Tag]) -> void

@@ -308,12 +308,12 @@ class ::Post < ::ApplicationRecord
     include ::Post::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::Post, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Post
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Post]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Post
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Post]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Post
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Post]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Post) -> void } -> ::Post
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Post) -> void } -> ::Array[::Post]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Post) -> void } -> ::Post
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Post) -> void } -> ::Array[::Post]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Post) -> void } -> ::Post
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Post) -> void } -> ::Array[::Post]
     def reload: () -> ::Array[::Post]
 
     def replace: (::Array[::Post]) -> void

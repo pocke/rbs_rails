@@ -296,9 +296,9 @@ class ::Book < ::ApplicationRecord
   def order_changed?: () -> bool
   def order_previously_changed?: () -> bool
   def reset_order: () -> void
-  def build_order: (?untyped) -> ::Order
-  def create_order: (?untyped) -> ::Order
-  def create_order!: (?untyped) -> ::Order
+  def build_order: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Order) -> void } -> ::Order
+  def create_order: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Order) -> void } -> ::Order
+  def create_order!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Order) -> void } -> ::Order
   def money: () -> ::Money?
   def money=: (::Money?) -> ::Money?
   module ::Book::GeneratedAssociationMethods
@@ -354,12 +354,12 @@ class ::Book < ::ApplicationRecord
     include ::Book::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::Book, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Book
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Book]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Book
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Book]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Book
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Book]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Book) -> void } -> ::Book
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Book) -> void } -> ::Array[::Book]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Book) -> void } -> ::Book
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Book) -> void } -> ::Array[::Book]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Book) -> void } -> ::Book
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Book) -> void } -> ::Array[::Book]
     def reload: () -> ::Array[::Book]
 
     def replace: (::Array[::Book]) -> void
