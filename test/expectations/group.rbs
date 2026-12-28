@@ -176,9 +176,9 @@ class ::Group < ::ApplicationRecord
 
   def thumbnail: () -> ::Thumbnail?
   def thumbnail=: (::Thumbnail?) -> ::Thumbnail?
-  def build_thumbnail: (?untyped) -> ::Thumbnail
-  def create_thumbnail: (?untyped) -> ::Thumbnail
-  def create_thumbnail!: (?untyped) -> ::Thumbnail
+  def build_thumbnail: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Thumbnail) -> void } -> ::Thumbnail
+  def create_thumbnail: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Thumbnail) -> void } -> ::Thumbnail
+  def create_thumbnail!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Thumbnail) -> void } -> ::Thumbnail
   def reload_thumbnail: () -> ::Thumbnail?
   def reset_thumbnail: () -> void
 
@@ -203,12 +203,12 @@ class ::Group < ::ApplicationRecord
     include ::Group::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::Group, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Group
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Group]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Group
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Group]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Group
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Group]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Group) -> void } -> ::Group
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Group) -> void } -> ::Array[::Group]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Group) -> void } -> ::Group
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Group) -> void } -> ::Array[::Group]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Group) -> void } -> ::Group
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Group) -> void } -> ::Array[::Group]
     def reload: () -> ::Array[::Group]
 
     def replace: (::Array[::Group]) -> void

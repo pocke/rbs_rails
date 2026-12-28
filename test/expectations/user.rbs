@@ -619,16 +619,16 @@ class ::User < ::ApplicationRecord
   def blog_ids=: (::Array[::Integer]) -> ::Array[::Integer]
   def avatar_attachment: () -> ::ActiveStorage::Attachment?
   def avatar_attachment=: (::ActiveStorage::Attachment?) -> ::ActiveStorage::Attachment?
-  def build_avatar_attachment: (?untyped) -> ::ActiveStorage::Attachment
-  def create_avatar_attachment: (?untyped) -> ::ActiveStorage::Attachment
-  def create_avatar_attachment!: (?untyped) -> ::ActiveStorage::Attachment
+  def build_avatar_attachment: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::ActiveStorage::Attachment) -> void } -> ::ActiveStorage::Attachment
+  def create_avatar_attachment: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::ActiveStorage::Attachment) -> void } -> ::ActiveStorage::Attachment
+  def create_avatar_attachment!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::ActiveStorage::Attachment) -> void } -> ::ActiveStorage::Attachment
   def reload_avatar_attachment: () -> ::ActiveStorage::Attachment?
   def reset_avatar_attachment: () -> void
   def avatar_blob: () -> ::ActiveStorage::Blob?
   def avatar_blob=: (::ActiveStorage::Blob?) -> ::ActiveStorage::Blob?
-  def build_avatar_blob: (?untyped) -> ::ActiveStorage::Blob
-  def create_avatar_blob: (?untyped) -> ::ActiveStorage::Blob
-  def create_avatar_blob!: (?untyped) -> ::ActiveStorage::Blob
+  def build_avatar_blob: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::ActiveStorage::Blob) -> void } -> ::ActiveStorage::Blob
+  def create_avatar_blob: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::ActiveStorage::Blob) -> void } -> ::ActiveStorage::Blob
+  def create_avatar_blob!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::ActiveStorage::Blob) -> void } -> ::ActiveStorage::Blob
   def reload_avatar_blob: () -> ::ActiveStorage::Blob?
   def reset_avatar_blob: () -> void
   def group: () -> ::Group
@@ -637,9 +637,9 @@ class ::User < ::ApplicationRecord
   def group_changed?: () -> bool
   def group_previously_changed?: () -> bool
   def reset_group: () -> void
-  def build_group: (?untyped) -> ::Group
-  def create_group: (?untyped) -> ::Group
-  def create_group!: (?untyped) -> ::Group
+  def build_group: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Group) -> void } -> ::Group
+  def create_group: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Group) -> void } -> ::Group
+  def create_group!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Group) -> void } -> ::Group
 
   module ::User::GeneratedAssociationMethods
     def avatar: () -> ::ActiveStorage::Attached::One
@@ -745,12 +745,12 @@ class ::User < ::ApplicationRecord
     include ::User::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::User, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::User
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::User]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::User
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::User]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::User
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::User]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::User) -> void } -> ::User
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::User) -> void } -> ::Array[::User]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::User) -> void } -> ::User
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::User) -> void } -> ::Array[::User]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::User) -> void } -> ::User
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::User) -> void } -> ::Array[::User]
     def reload: () -> ::Array[::User]
 
     def replace: (::Array[::User]) -> void

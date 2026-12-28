@@ -715,12 +715,12 @@ module ::Audited
       include ::Audited::Audit::GeneratedRelationMethods
       include ::ActiveRecord::Relation::Methods[::Audited::Audit, ::Integer]
 
-      def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Audited::Audit
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Audited::Audit]
-      def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Audited::Audit
-                | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Audited::Audit]
-      def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Audited::Audit
-                 | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Audited::Audit]
+      def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Audited::Audit) -> void } -> ::Audited::Audit
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Audited::Audit) -> void } -> ::Array[::Audited::Audit]
+      def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Audited::Audit) -> void } -> ::Audited::Audit
+                | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Audited::Audit) -> void } -> ::Array[::Audited::Audit]
+      def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Audited::Audit) -> void } -> ::Audited::Audit
+                 | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Audited::Audit) -> void } -> ::Array[::Audited::Audit]
       def reload: () -> ::Array[::Audited::Audit]
 
       def replace: (::Array[::Audited::Audit]) -> void

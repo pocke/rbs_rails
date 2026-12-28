@@ -313,12 +313,12 @@ class ::Blog < ::ApplicationRecord
     include ::Blog::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::Blog, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Blog
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Blog]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Blog
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Blog]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Blog
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Blog]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Blog) -> void } -> ::Blog
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Blog) -> void } -> ::Array[::Blog]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Blog) -> void } -> ::Blog
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Blog) -> void } -> ::Array[::Blog]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Blog) -> void } -> ::Blog
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Blog) -> void } -> ::Array[::Blog]
     def reload: () -> ::Array[::Blog]
 
     def replace: (::Array[::Blog]) -> void

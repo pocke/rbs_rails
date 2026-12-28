@@ -416,9 +416,9 @@ class ::DeliveryAddress < ::ApplicationRecord
   def user_changed?: () -> bool
   def user_previously_changed?: () -> bool
   def reset_user: () -> void
-  def build_user: (?untyped) -> ::User
-  def create_user: (?untyped) -> ::User
-  def create_user!: (?untyped) -> ::User
+  def build_user: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::User) -> void } -> ::User
+  def create_user: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::User) -> void } -> ::User
+  def create_user!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::User) -> void } -> ::User
   def address: () -> ::Address
   def address=: (::Address) -> ::Address
   module ::DeliveryAddress::GeneratedAssociationMethods
@@ -439,12 +439,12 @@ class ::DeliveryAddress < ::ApplicationRecord
     include ::DeliveryAddress::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::DeliveryAddress, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::DeliveryAddress
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::DeliveryAddress]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::DeliveryAddress
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::DeliveryAddress]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::DeliveryAddress
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::DeliveryAddress]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::DeliveryAddress) -> void } -> ::DeliveryAddress
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::DeliveryAddress) -> void } -> ::Array[::DeliveryAddress]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::DeliveryAddress) -> void } -> ::DeliveryAddress
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::DeliveryAddress) -> void } -> ::Array[::DeliveryAddress]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::DeliveryAddress) -> void } -> ::DeliveryAddress
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::DeliveryAddress) -> void } -> ::Array[::DeliveryAddress]
     def reload: () -> ::Array[::DeliveryAddress]
 
     def replace: (::Array[::DeliveryAddress]) -> void

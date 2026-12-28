@@ -228,12 +228,12 @@ class ::OrderSummary < ::ApplicationRecord
     include ::OrderSummary::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::OrderSummary, [ ::ActiveSupport::TimeWithZone, ::Integer ]]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::OrderSummary
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::OrderSummary]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::OrderSummary
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::OrderSummary]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::OrderSummary
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::OrderSummary]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::OrderSummary) -> void } -> ::OrderSummary
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::OrderSummary) -> void } -> ::Array[::OrderSummary]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::OrderSummary) -> void } -> ::OrderSummary
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::OrderSummary) -> void } -> ::Array[::OrderSummary]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::OrderSummary) -> void } -> ::OrderSummary
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::OrderSummary) -> void } -> ::Array[::OrderSummary]
     def reload: () -> ::Array[::OrderSummary]
 
     def replace: (::Array[::OrderSummary]) -> void

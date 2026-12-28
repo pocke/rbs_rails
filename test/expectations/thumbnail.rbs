@@ -216,9 +216,9 @@ class ::Thumbnail < ::ApplicationRecord
   def blog_changed?: () -> bool
   def blog_previously_changed?: () -> bool
   def reset_blog: () -> void
-  def build_blog: (?untyped) -> ::Blog
-  def create_blog: (?untyped) -> ::Blog
-  def create_blog!: (?untyped) -> ::Blog
+  def build_blog: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Blog) -> void } -> ::Blog
+  def create_blog: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Blog) -> void } -> ::Blog
+  def create_blog!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair? attributes) ?{ (::Blog) -> void } -> ::Blog
 
   module ::Thumbnail::GeneratedAssociationMethods
   end
@@ -238,12 +238,12 @@ class ::Thumbnail < ::ApplicationRecord
     include ::Thumbnail::GeneratedRelationMethods
     include ::ActiveRecord::Relation::Methods[::Thumbnail, ::Integer]
 
-    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Thumbnail
-             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Thumbnail]
-    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Thumbnail
-              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Thumbnail]
-    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ () -> untyped } -> ::Thumbnail
-               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ () -> untyped } -> ::Array[::Thumbnail]
+    def build: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Thumbnail) -> void } -> ::Thumbnail
+             | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Thumbnail) -> void } -> ::Array[::Thumbnail]
+    def create: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Thumbnail) -> void } -> ::Thumbnail
+              | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Thumbnail) -> void } -> ::Array[::Thumbnail]
+    def create!: (?::ActiveRecord::Associations::CollectionProxy::_EachPair attributes) ?{ (::Thumbnail) -> void } -> ::Thumbnail
+               | (::Array[::ActiveRecord::Associations::CollectionProxy::_EachPair] attributes) ?{ (::Thumbnail) -> void } -> ::Array[::Thumbnail]
     def reload: () -> ::Array[::Thumbnail]
 
     def replace: (::Array[::Thumbnail]) -> void
