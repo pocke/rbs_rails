@@ -258,7 +258,7 @@ gems:
   source:
     type: stdlib
 - name: prism
-  version: 1.2.0
+  version: 1.9.0
   source:
     type: rubygems
 - name: rack
