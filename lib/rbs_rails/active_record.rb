@@ -275,9 +275,9 @@ module RbsRails
 
           setter_name = "#{association_name}_attributes="
           if reflection.collection?
-            "def #{setter_name}: (Hash[untyped, untyped] | Array[Hash[untyped, untyped]]) -> void"
+            "def #{setter_name}: (::Hash[untyped, untyped] | ::Array[::Hash[untyped, untyped]]) -> void"
           else
-            "def #{setter_name}: (Hash[untyped, untyped]) -> void"
+            "def #{setter_name}: (::Hash[untyped, untyped]) -> void"
           end
         end.compact.join("\n")
       end
